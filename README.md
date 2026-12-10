@@ -1,6 +1,6 @@
 # firefox-162-nova-fix
 
-Source: https://codeberg.org/Abhinav1217/firefox-162-nova-fix. The GitHub copy is a read-only mirror.
+Source: https://codeberg.org/Abhinav1217/firefox-162-nova-fix. The GitHub repo is a read-only mirror and issue tracker. Submit pull requests on the Codeberg repo only.
 
 Turns off the Firefox Nova redesign on macOS (Firefox 162+), which brings back the compact, less rounded tabs.
 
